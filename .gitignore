@@ -1,0 +1,20 @@
+# .NET build artifacts
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+
+# Runtime data & local secrets (DO NOT COMMIT!)
+App_Data/
+*.db
+*.db-shm
+*.db-wal
+jwt.key
+
+# Logs & temp
+logs/
+*.log
+.DS_Store
+Thumbs.db

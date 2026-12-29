@@ -1,0 +1,15 @@
+services:
+  leaveflow:
+    build: .
+    container_name: leaveflow
+    restart: unless-stopped
+    ports:
+      - "5080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - LEAVEFLOW_JWT_KEY=${LEAVEFLOW_JWT_KEY:-change-this-to-a-long-random-32-plus-character-secret}
+    volumes:
+      - leaveflow_data:/app/App_Data
+
+volumes:
+  leaveflow_data:
